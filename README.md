@@ -21,6 +21,8 @@ Not all my projects are on GH but here are some, grouped by language usage:
   - [module system](https://github.com/mykhail0/module-system) - concurrent
     module system similar to an actor model, where modules can schedule and
     exchange messages, implemented in an asynchronous paradigm
+  - [distributed systems](https://github.com/mykhail0/distributed-systems) -
+    coursework on implementing various distributed systems algorithms
 - x86-64 assembly:
   - [concurrent calculator](https://github.com/mykhail0/notec)
   - [diakrytynizator](https://github.com/mykhail0/diakrytynizator) - UTF-8 text
